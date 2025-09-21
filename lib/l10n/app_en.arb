@@ -1,0 +1,333 @@
+{
+  "@@locale": "en",
+  "santhali": "Santhali",
+
+  "app_title": "Smart Civic Portal",
+  "login_subtitle": "Report civic issues and connect with your local government",
+  "phone_number": "Phone Number",
+  "enter_phone_number": "Enter your phone number",
+  "send_otp": "Send OTP",
+  "login_as_worker": "Login as Worker",
+  "government_initiative": "Government of Jharkhand Initiative",
+  "secure_and_verified": "Secure & Verified",
+  "english": "English",
+  "hindi": "Hindi",
+  "enter_valid_phone": "Enter a valid 10-digit phone number",
+  "enter_phone_number_message": "Enter phone number",
+  "verification_failed": "Verification Failed",
+  "error_message": "Error",
+  "verify_otp": "Verify OTP",
+  "enter_otp_code": "Enter the 6-digit code sent",
+  "verify_and_login": "Verify & Login",
+  "didnt_receive_otp": "Didn't receive OTP?",
+  "resend": "Resend",
+  "otp_resent_web": "OTP resent successfully (Web)",
+  "otp_resent_mobile": "OTP resent successfully (Mobile)",
+
+  "complete_profile": "Complete Your Profile",
+  "profile_subtitle": "Please provide your details to continue",
+  "full_name": "Full Name",
+  "name_validation_message": "Enter a valid name (no numbers)",
+  "verified": "Verified",
+  "email_optional": "Email (Optional)",
+  "email_validation_message": "Enter a valid email address",
+  "profile_save_failed": "Failed to save profile",
+  "continue_text": "Continue",
+  "select_language": "Select Language",
+
+  "home": "Home",
+  "report": "Report",
+  "complaints": "Complaints",
+  "profile": "Profile",
+  "creatingReport": "Creating report...",
+  "good_morning": "Good Morning,",
+  "good_afternoon": "Good Afternoon,",
+  "good_evening": "Good Evening,",
+  "quickReport": "Quick Report",
+  "garbage": "Garbage",
+  "streetLight": "Street Light",
+  "roadDamage": "Road Damage",
+  "water": "Water",
+  "currentBadge": "Current Badge",
+  "civicHero": "Civic Hero",
+  "badgeProgress": "70% to next badge",
+  "reportsSummary": "Reports Summary",
+  "total": "Total",
+  "pending": "Pending",
+  "inProgress": "In Progress",
+  "success": "Success!",
+  "resolved": "Resolved",
+  "recentReports": "Recent Reports",
+  "brokenStreetLight": "Broken Street Light",
+  "garbageCollection": "Garbage Collection",
+  "potholeRepair": "Pothole Repair",
+
+  "reportIssue": "Report an Issue",
+  "selectCategory": "Select Category",
+  "selectCategoryHint": "Choose a category",
+  "categoryRequired": "Category is required",
+  "subcategory": "Subcategory",
+  "subcategoryHint": "Choose a subcategory",
+  "subcategoryRequired": "Subcategory is required",
+  "pleaseSpecify": "Please specify",
+  "pleaseSpecifyIssue": "Please specify the issue",
+  "capturePhotos": "Capture Photos",
+  "photoNote": "At least 1 photo required. Up to 3 photos allowed.",
+  "location": "Location",
+  "autoDetectedLocation": "Auto-detected Location",
+  "fetchingAddress": "Fetching address...",
+  "addressNotFound": "Address not found",
+  "fetchingGps": "Fetching GPS...",
+  "refresh": "Refresh",
+  "additionalDetails": "Additional Details",
+  "enterDetails": "Enter details...",
+  "recording": "Recording...",
+  "playing": "Playing...",
+  "recordVoiceNote": "Record voice note (optional)",
+  "voiceNoteRecorded": "Voice note recorded",
+  "deleteVoiceNote": "Delete voice note",
+  "submitReport": "Submit Report",
+
+  "myReports": "My Complaints",
+  "all": "All",
+  "footerNote": "Government of Jharkhand Initiative – Secure & Verified",
+  "settings": "Settings",
+  "notifications": "Notifications",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfUse": "Terms of Use",
+  "support": "Support",
+  "faq": "FAQ",
+  "contactSupport": "Contact Support",
+  "logout": "Logout",
+
+  "workerLoginTitle": "Worker Login",
+  "workerLoginSubtitle": "Enter your credentials to access the Worker Dashboard",
+  "userIdLabel": "User ID",
+  "passwordLabel": "Password",
+  "loginButton": "Login",
+  "backToCitizenLoginButton": "Back to Citizen Login",
+  "enterCredentialsError": "Enter both User ID and Password",
+  "invalidCredentialsError": "Invalid User ID or Password",
+  "workerDashboard": "Worker Dashboard",
+  "municipalServices": "Municipal Services",
+  "recentComplaints": "Recent Complaints",
+  "myTasks": "My Tasks",
+
+  "completed": "Completed",
+
+  "filterAll": "All",
+  "filterPending": "Pending",
+  "filterInProgress": "In Progress",
+  "filterCompleted": "Completed",
+
+  "roadMaintenance": "Road Maintenance",
+  "wasteManagement": "Waste Management",
+  "streetLighting": "Street Lighting",
+  "bulbReplacement": "Bulb Replacement",
+
+  "priorityHigh": "High",
+  "priorityMedium": "Medium",
+  "priorityLow": "Low",
+
+  "viewDetails": "View Details",
+  "workerId": "Worker ID",
+  "phoneNumber": "Phone Number",
+  "department": "Department",
+  "assignedArea": "Assigned Area",
+  "recognitionProgress": "Recognition & Progress",
+  "tasksCompleted": "Tasks Completed",
+  "earnedBadges": "Earned Badges",
+  "quickResponse": "Quick Response",
+  "qualityWork": "Quality Work",
+  "onTime": "On Time",
+  "changePassword": "Change Password",
+  "currentPassword": "Current Password",
+  "newPassword": "New Password",
+  "confirmPassword": "Confirm Password",
+  "update": "Update",
+  "cancel": "Cancel",
+  "passwordTooShort": "Password must be at least 6 characters",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "passwordUpdateSuccess": "Password updated successfully",
+  "currentPasswordIncorrect": "Current password is incorrect",
+  "changeLanguage": "Change Language",
+  "pauseVoiceNote": "Pause Voice Note",
+  "playVoiceNote": "Play Voice Note",
+  "complaintNotFound": "Complaint not found.",
+  "refId": "REF: {id}",
+  "@refId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "close": "Close",
+  "raiseGrievance": "Raise a Grievance",
+  "statusTimeline": "Status Timeline",
+  "submitted": "Submitted",
+  "reportSubmittedByCitizen": "Report submitted by citizen.",
+  "assigned": "Assigned",
+  "timestampNotAvailable": "Timestamp not available",
+  "assignedToMunicipalworker": "Your complaint will be reviewed by our team within 24 hours and assigned to the relevant department for resolution.",
+  "updateTimestampPending": "Update timestamp pending",
+  "workHasStarted": "Work has started on your complaint.",
+  "issueResolved": "The issue has been resolved.",
+  "permissionRequired": "Permission Required",
+  "locationPermissionPermanentlyDenied": "Location permission is permanently denied. Please enable it from app settings.",
+  "openSettings": "Open Settings",
+  "locationPermissionDenied": "Location permission denied",
+  "unableToFetchLocation": "Unable to fetch location",
+  "gpsCoordinates": "GPS coordinates: {gps}",
+  "@gpsCoordinates": {
+    "placeholders": {
+      "gps": {
+        "type": "String"
+      }
+    }
+  },
+  "submitFailed": "Failed to submit: {error}",
+  "@submitFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingReview": "Pending Review",
+  "currentStage": "Current Stage",
+  "waitingForAssignment": "Waiting for worker assignment",
+  "notYet": "Not Yet",
+  "assignedToMunicipalWorker": "Your complaint has been assigned to a municipal worker",
+  "submitted": "Complaint Submitted",
+  "reportSubmittedByCitizen": "Your complaint has been submitted successfully!",
+  "reportDetails": "Report Details",
+  "photosSubmitted": "Photos Submitted",
+  "issueDescription": "Issue Description",
+  "viewDetails": "Track Complaint",
+  "errorMessage": "Error",
+  "reportIssue": "Report an Issue",
+  "notAvailable": "Not available",
+    "refId": "REF: {id}",
+  "@refId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+"worker": "Worker",
+"selectLanguage": "Select Language",
+"guest": "Guest User",
+"capture": "Capture",
+"before": "Before",
+"after": "After",
+"verifyingAI": "Verifying with AI...",
+"aiVerifiedProof": "AI Verified Proof",
+
+  "reportIssuee": "Report Another Issue",
+  "complaintDetails": "Complaint Details",
+  "complaintId": "Complaint ID",
+  "navigate": "Navigate",
+  "citizenSubmission": "Citizen Submission",
+  "photos": "Photos",
+  "noPhotosAvailable": "No photos available.",
+  "description": "Description",
+  "completionProof": "Completion Proof",
+  "noCompletionPhotos": "No completion photos available.",
+  "noDescriptionProvided": "No description provided.",
+  "uploadCompletionPhotos": "Upload Completion Photos",
+  "markAsInProgress": "Mark as In Progress",
+  "statusUpdated": "Status updated to \"{status}\"",
+  "@statusUpdated": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToUpdateStatus": "Failed to update status: {error}",
+  "@failedToUpdateStatus": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotOpenMaps": "Could not open Maps",
+  "completionProofTitle": "Completion Proof",
+  "completionProofInfo": "Upload at least 1 photo (max 3) as proof of work completion.",
+  "photoRequirementNote": "At least 1 photo required. Up to 3 photos allowed.",
+  "addNotesHint": "Add notes/remarks (optional)",
+  "submitting": "Submitting...",
+  "submit": "Submit",
+  "failedToSubmitProof": "Failed to submit proof: {error}",
+  "@failedToSubmitProof": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+    "failedToSubmitProof": "Failed to submit proof: {error}",
+  "@failedToSubmitProof": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "storagePermissionDenied": "Storage permission denied",
+  "workCompletionReport": "Work Completion Report",
+  "pdfComplaintId": "Complaint ID: {id}",
+  "@pdfComplaintId": { "placeholders": { "id": { "type": "String" } } },
+  "pdfSupervisorId": "Supervisor ID: {id}",
+  "@pdfSupervisorId": { "placeholders": { "id": { "type": "String" } } },
+  "pdfCitizenId": "Citizen ID: {id}",
+  "@pdfCitizenId": { "placeholders": { "id": { "type": "String" } } },
+  "pdfStatus": "Status: Completed",
+  "pdfDate": "Date: {date}",
+  "@pdfDate": { "placeholders": { "date": { "type": "String" } } },
+  "downloadsDirNotFound": "Downloads directory not found",
+  "downloaded": "Downloaded successfully",
+  "failedToDownloadReport": "Failed to download report: {error}",
+  "@failedToDownloadReport": { "placeholders": { "error": { "type": "String" } } },
+  "workMarkedAsResolved": "Work Marked as Resolved!",
+  "completionProofSent": "Your completion proof has been sent to the complaint owner and supervisor.",
+  "shareStatus": "Share Status",
+  "downloadReport": "Download Report",
+  "backToHome": "Back to Home",
+    "workerNotificationsTitle": "Notifications",
+  "noNotificationsYet": "No notifications yet.",
+"faqTitle": "FAQ",
+  "faqQ1": "How do I submit a complaint?",
+  "faqA1": "Go to the home page and tap the '+' button or 'Report Issue' to submit a new complaint.",
+  "faqQ2": "How can I track my complaint status?",
+  "faqA2": "Open 'My Reports' to see the status and details of all your complaints.",
+  "faqQ3": "How do I update my profile information?",
+  "faqA3": "Tap the edit icon on your profile page to update your name or email.",
+  "faqQ4": "What do the different complaint statuses mean?",
+  "faqA4": "Pending: Waiting for review.\nAssigned: Assigned to a worker.\nIn Progress: Work has started.\nResolved: Issue has been fixed.",
+  "faqQ5": "How do I raise a grievance if my complaint is not resolved?",
+  "faqA5": "Open the complaint details and tap 'Raise Grievance' at the bottom.",
+  
+    "report": "Creating report...",
+    "failedToDownloadReport": "Failed to create report: {error}",
+    "@failedToDownloadReport": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "failedToOpenReport": "Could not open report: {errorMessage}",
+    "@failedToOpenReport": {
+        "placeholders": {
+            "errorMessage": {
+                "type": "String"
+            }
+        }
+    }
+}
+
+
